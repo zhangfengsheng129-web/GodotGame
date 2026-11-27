@@ -1,0 +1,43 @@
+{
+  "potion_price": 50,
+  "potion_heal_amount": 10,
+  "gacha_cost": 30,
+  "items": [
+    {
+      "id": "hint_letter",
+      "name": "文字ヒントのルーペ",
+      "category": "hint",
+      "type": "reveal_letter",
+      "value": 1,
+      "weight": 35,
+      "description": "未開示の正解文字を1文字ランダムに開示する"
+    },
+    {
+      "id": "exclude_letters",
+      "name": "除外の砂時計",
+      "category": "hint",
+      "type": "remove_unused",
+      "value": 3,
+      "weight": 25,
+      "description": "単語に含まれないキーボードの不要文字を3つ除外する"
+    },
+    {
+      "id": "atk_boost",
+      "name": "魔導のインク",
+      "category": "battle",
+      "type": "damage_multiplier",
+      "value": 1.5,
+      "weight": 25,
+      "description": "次回のWordle一致ダメージを1.5倍に強化する"
+    },
+    {
+      "id": "shield_barrier",
+      "name": "羊皮紙の盾",
+      "category": "battle",
+      "type": "damage_reduction",
+      "value": 0.5,
+      "weight": 15,
+      "description": "敵からの次回の反撃ダメージを半減する"
+    }
+  ]
+}
