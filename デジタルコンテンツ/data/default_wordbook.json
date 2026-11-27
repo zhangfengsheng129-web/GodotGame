@@ -1,0 +1,114 @@
+{
+  "levels": {
+    "1": "基礎（〜600点目安）",
+    "2": "中級（〜750点目安）",
+    "3": "上級（800点〜目安）"
+  },
+  "words": [
+    {
+      "id": "w_101",
+      "word": "schedule",
+      "meaning": "予定、スケジュール",
+      "level": 1,
+      "unlocked": false
+    },
+    {
+      "id": "w_102",
+      "word": "confirm",
+      "meaning": "確認する、確定する",
+      "level": 1,
+      "unlocked": false
+    },
+    {
+      "id": "w_103",
+      "word": "provide",
+      "meaning": "提供する、支給する",
+      "level": 1,
+      "unlocked": false
+    },
+    {
+      "id": "w_104",
+      "word": "request",
+      "meaning": "要請する、依頼",
+      "level": 1,
+      "unlocked": false
+    },
+    {
+      "id": "w_105",
+      "word": "deliver",
+      "meaning": "配達する、届ける",
+      "level": 1,
+      "unlocked": false
+    },
+    {
+      "id": "w_201",
+      "word": "contract",
+      "meaning": "契約、契約書",
+      "level": 2,
+      "unlocked": false
+    },
+    {
+      "id": "w_202",
+      "word": "estimate",
+      "meaning": "見積もる、推定する",
+      "level": 2,
+      "unlocked": false
+    },
+    {
+      "id": "w_203",
+      "word": "purchase",
+      "meaning": "購入する、購入",
+      "level": 2,
+      "unlocked": false
+    },
+    {
+      "id": "w_204",
+      "word": "warranty",
+      "meaning": "保証、保証書",
+      "level": 2,
+      "unlocked": false
+    },
+    {
+      "id": "w_205",
+      "word": "register",
+      "meaning": "登録する、記録する",
+      "level": 2,
+      "unlocked": false
+    },
+    {
+      "id": "w_301",
+      "word": "allocate",
+      "meaning": "割り当てる、配分する",
+      "level": 3,
+      "unlocked": false
+    },
+    {
+      "id": "w_302",
+      "word": "feasible",
+      "meaning": "実行可能な、実現できる",
+      "level": 3,
+      "unlocked": false
+    },
+    {
+      "id": "w_303",
+      "word": "compensate",
+      "meaning": "補償する、埋め合わせをする",
+      "level": 3,
+      "unlocked": false
+    },
+    {
+      "id": "w_304",
+      "word": "discrepancy",
+      "meaning": "不一致、相違",
+      "level": 3,
+      "unlocked": false
+    },
+    {
+      "id": "w_305",
+      "word": "streamline",
+      "meaning": "合理化する、効率化する",
+      "level": 3,
+      "unlocked": false
+    }
+  ]
+}
