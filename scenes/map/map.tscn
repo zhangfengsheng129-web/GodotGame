@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://dntkh8uvu8ec5"]
+
+[ext_resource type="Script" uid="uid://psioxxmiip36" path="res://scenes/map/map.gd" id="1_sxf4j"]
+
+[node name="MapScene" type="Control" unique_id=1079463460]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_sxf4j")
+
+[node name="ScrollContainer" type="ScrollContainer" parent="." unique_id=550055343]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MapContent" type="Control" parent="ScrollContainer" unique_id=1334062115]
+layout_mode = 2
